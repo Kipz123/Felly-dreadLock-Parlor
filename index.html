@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Felly Dreadlock Parlor - Professional women's dreadlock installation, maintenance, and retouch services in Kachibora Center, Cherangany. Expert locticians specializing in natural hair care. Book your appointment today.">
+    <meta name="keywords" content="dreadlocks, locs, women dreadlocks, dreadlock installation, dreadlock retouch, dreadlock maintenance, natural hair, loc salon, loctician, hair braiding, protective styles, Cherangany, Kachibora">
+    <meta name="author" content="Felly Dreadlock Parlor">
+    <meta property="og:title" content="Felly Dreadlock Parlor - Professional Dreadlock Services">
+    <meta property="og:description" content="Expert dreadlock installation, maintenance, and styling for women at Kachibora Center, Cherangany. Transform your natural hair journey with our professional loc services.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1200">
+    <title>Felly Dreadlock Parlor | Professional Dreadlock Installation & Maintenance - Cherangany</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #8B4513;
+            --secondary: #D4A574;
+            --accent: #C19A6B;
+            --dark: #2C1810;
+            --light: #F5E6D3;
+            --white: #FFFFFF;
+            --success: #4CAF50;
+            --danger: #f44336;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background: var(--white);
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+            color: var(--white);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--white);
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Admin Login Button */
+        .admin-btn {
+            background: var(--secondary);
+            color: var(--dark);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s;
+        }
+
+        .admin-btn:hover {
+            background: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1600') center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            margin-top: 70px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: var(--secondary);
+            color: var(--dark);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 2rem;
+            background: var(--light);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--dark);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .service-card p {
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--secondary);
+        }
+
+        /* Portfolio Section */
+        .portfolio {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .portfolio-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            cursor: pointer;
+            aspect-ratio: 1;
+            background: var(--light);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            padding: 2rem 1rem 1rem;
+            color: var(--white);
+            transform: translateY(100%);
+            transition: transform 0.3s;
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            transform: translateY(0);
+        }
+
+        /* Booking Section */
+        .booking {
+            padding: 5rem 2rem;
+            background: var(--light);
+        }
+
+        .booking-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid var(--accent);
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        /* About Section */
+        .about {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 5rem 2rem;
+            background: var(--light);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .stars {
+            color: var(--secondary);
+            font-size: 1.2rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 3rem 2rem 1rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--secondary);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--primary);
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: var(--success);
+            color: white;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: var(--white);
+            margin: 5% auto;
+            padding: 0;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 1200px;
+            max-height: 85vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+            color: var(--white);
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-header h2 {
+            margin: 0;
+        }
+
+        .close {
+            color: var(--white);
+            font-size: 2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .close:hover {
+            color: var(--secondary);
+        }
+
+        .modal-body {
+            padding: 2rem;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        /* Admin Dashboard Styles */
+        .admin-tabs {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            border-bottom: 2px solid var(--light);
+        }
+
+        .tab-button {
+            padding: 1rem 2rem;
+            background: none;
+            border: none;
+            color: var(--dark);
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab-button.active {
+            color: var(--primary);
+            border-bottom-color: var(--primary);
+            font-weight: bold;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        /* Portfolio Upload Section */
+        .upload-section {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+
+        .file-input-wrapper {
+            position: relative;
+            display: inline-block;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .file-input-wrapper input[type="file"] {
+            position: absolute;
+            left: -9999px;
+        }
+
+        .file-input-label {
+            display: block;
+            padding: 1rem;
+            background: var(--white);
+            border: 2px dashed var(--primary);
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .file-input-label:hover {
+            background: var(--light);
+            border-color: var(--secondary);
+        }
+
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .preview-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            aspect-ratio: 1;
+        }
+
+        .preview-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .remove-btn {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            background: var(--danger);
+            color: white;
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .admin-portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .admin-portfolio-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            background: var(--light);
+        }
+
+        .admin-portfolio-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .portfolio-item-info {
+            padding: 1rem;
+        }
+
+        .delete-portfolio-btn {
+            width: 100%;
+            padding: 0.5rem;
+            background: var(--danger);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .delete-portfolio-btn:hover {
+            background: #d32f2f;
+        }
+
+        /* Appointments Table */
+        .appointments-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .appointments-table th,
+        .appointments-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--light);
+        }
+
+        .appointments-table th {
+            background: var(--primary);
+            color: var(--white);
+            font-weight: bold;
+        }
+
+        .appointments-table tr:hover {
+            background: var(--light);
+        }
+
+        .status-badge {
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .status-pending {
+            background: #FFF3CD;
+            color: #856404;
+        }
+
+        .status-confirmed {
+            background: #D4EDDA;
+            color: #155724;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: var(--dark);
+                flex-direction: column;
+                padding: 2rem;
+                display: none;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-content p {
+                font-size: 1.2rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .modal-content {
+                width: 95%;
+                margin: 2% auto;
+            }
+
+            .admin-tabs {
+                flex-direction: column;
+            }
+
+            .appointments-table {
+                font-size: 0.9rem;
+            }
+
+            .appointments-table th,
+            .appointments-table td {
+                padding: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Felly Dreadlock Parlor</div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><button class="admin-btn" onclick="openAdminModal()">Admin</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Felly Dreadlock Parlor</h1>
+            <p>Expert Dreadlock Installation, Maintenance & Styling</p>
+            <a href="#booking" class="cta-button">Book Your Appointment</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Dreadlock Installation</h3>
+                    <p>Professional installation using methods best suited for your hair type. We create beautiful, healthy locs that will last for years.</p>
+                    <p class="price">From KSh 3,000</p>
+                </div>
+                <div class="service-card">
+                    <h3>Loc Retouch & Maintenance</h3>
+                    <p>Keep your locs looking fresh and healthy. We specialize in root maintenance, palm rolling, and interlocking techniques.</p>
+                    <p class="price">From KSh 1,500</p>
+                </div>
+                <div class="service-card">
+                    <h3>Loc Styling</h3>
+                    <p>Transform your locs with beautiful updos, twists, and creative styles for any occasion. Perfect for weddings and special events.</p>
+                    <p class="price">From KSh 1,000</p>
+                </div>
+                <div class="service-card">
+                    <h3>Loc Repair & Restoration</h3>
+                    <p>Expert repair services for damaged or thinning locs. We can restore and strengthen your locs back to health.</p>
+                    <p class="price">From KSh 2,000</p>
+                </div>
+                <div class="service-card">
+                    <h3>Loc Extensions</h3>
+                    <p>Add length and volume to your existing locs with our seamless extension services using high-quality human hair.</p>
+                    <p class="price">From KSh 4,000</p>
+                </div>
+                <div class="service-card">
+                    <h3>Consultation</h3>
+                    <p>Not sure where to start? Book a consultation to discuss your hair goals and get personalized recommendations.</p>
+                    <p class="price">Free</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Our Work</h2>
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Default portfolio items -->
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=600" alt="Dreadlock installation example">
+                    <div class="portfolio-overlay">
+                        <h4>Fresh Installation</h4>
+                        <p>Sister locs technique</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=600" alt="Maintained dreadlocks">
+                    <div class="portfolio-overlay">
+                        <h4>Retouch & Style</h4>
+                        <p>6-month maintenance</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=600" alt="Styled dreadlocks">
+                    <div class="portfolio-overlay">
+                        <h4>Formal Updo</h4>
+                        <p>Wedding style</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=600" alt="Long dreadlocks">
+                    <div class="portfolio-overlay">
+                        <h4>Mature Locs</h4>
+                        <p>2+ years journey</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600" alt="Colored dreadlocks">
+                    <div class="portfolio-overlay">
+                        <h4>Color & Style</h4>
+                        <p>Custom highlights</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?w=600" alt="Dreadlock extensions">
+                    <div class="portfolio-overlay">
+                        <h4>Loc Extensions</h4>
+                        <p>Added length & volume</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Felly Dreadlock Parlor</h2>
+                    <p>Located at Kachibora Center, Cherangany, Felly Dreadlock Parlor has become the premier destination for women seeking expert dreadlock services in the region.</p>
+                    <p>With years of experience in natural hair care and loc maintenance, our certified locticians are passionate about helping you embrace and celebrate your natural hair journey. We use only the highest quality products and proven techniques to ensure your locs remain healthy, beautiful, and strong.</p>
+                    <p>Whether you're just starting your loc journey or maintaining mature locs, we provide personalized care tailored to your unique hair texture and lifestyle.</p>
+                    <a href="#booking" class="cta-button">Start Your Journey</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=800" alt="Professional loctician at work">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Best loctician I've ever been to! My locs have never looked healthier. The attention to detail and care is incredible."</p>
+                    <p class="testimonial-author">- Grace M.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"I started my loc journey here 2 years ago and I couldn't be happier. Professional, clean, and always on time!"</p>
+                    <p class="testimonial-author">- Faith K.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The retouch service is amazing. My locs always look fresh and neat. Highly recommend Felly Dreadlock Parlor!"</p>
+                    <p class="testimonial-author">- Joy W.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2 class="section-title">Book Your Appointment</h2>
+            <form class="booking-form" id="bookingForm" onsubmit="handleSubmit(event)">
+                <div id="successMessage" class="success-message">
+                    Thank you! Your appointment request has been received. We'll contact you shortly to confirm.
+                </div>
+                
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="0712345678">
+                </div>
+                
+                <div class="form-group">
+                    <label for="service">Service *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="installation">Dreadlock Installation</option>
+                        <option value="retouch">Loc Retouch & Maintenance</option>
+                        <option value="styling">Loc Styling</option>
+                        <option value="repair">Loc Repair & Restoration</option>
+                        <option value="extensions">Loc Extensions</option>
+                        <option value="consultation">Consultation</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="time">Preferred Time *</label>
+                    <select id="time" name="time" required>
+                        <option value="">Select a time</option>
+                        <option value="09:00">9:00 AM</option>
+                        <option value="10:00">10:00 AM</option>
+                        <option value="11:00">11:00 AM</option>
+                        <option value="12:00">12:00 PM</option>
+                        <option value="13:00">1:00 PM</option>
+                        <option value="14:00">2:00 PM</option>
+                        <option value="15:00">3:00 PM</option>
+                        <option value="16:00">4:00 PM</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Additional Notes</label>
+                    <textarea id="message" name="message" placeholder="Tell us about your hair, any special requirements, or questions you have..."></textarea>
+                </div>
+                
+                <button type="submit" class="cta-button">Submit Booking Request</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Felly Dreadlock Parlor</h3>
+                <p>Professional dreadlock services for women. Celebrating natural hair beauty.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="WhatsApp">💬</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#booking">Book Appointment</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>📍 Kachibora Center, Cherangany</li>
+                    <li>📞 0793563866</li>
+                    <li>✉️ info@fellydreadlocks.com</li>
+                    <li>🕒 Mon-Sat: 8AM - 6PM</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2026 Felly Dreadlock Parlor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Admin Modal -->
+    <div id="adminModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Admin Dashboard</h2>
+                <span class="close" onclick="closeAdminModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="admin-tabs">
+                    <button class="tab-button active" onclick="switchTab('portfolio')">Manage Portfolio</button>
+                    <button class="tab-button" onclick="switchTab('appointments')">View Appointments</button>
+                    <button class="tab-button" onclick="switchTab('settings')">SMS Settings</button>
+                </div>
+
+                <!-- Portfolio Management Tab -->
+                <div id="portfolioTab" class="tab-content active">
+                    <h3>Upload Portfolio Images</h3>
+                    <div class="upload-section">
+                        <div class="file-input-wrapper">
+                            <input type="file" id="portfolioUpload" accept="image/*" multiple onchange="handleFileSelect(event)">
+                            <label for="portfolioUpload" class="file-input-label">
+                                <p>📷 Click to upload images or drag and drop</p>
+                                <p style="font-size: 0.9rem; color: #666;">Supports: JPG, PNG, GIF (Max 5MB each)</p>
+                            </label>
+                        </div>
+                        <div class="preview-grid" id="previewGrid"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="imageTitle">Image Title</label>
+                        <input type="text" id="imageTitle" placeholder="e.g., Fresh Installation">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="imageDescription">Description</label>
+                        <input type="text" id="imageDescription" placeholder="e.g., Sister locs technique">
+                    </div>
+
+                    <button class="cta-button" onclick="uploadPortfolioImages()">Save to Portfolio</button>
+
+                    <h3 style="margin-top: 3rem;">Current Portfolio</h3>
+                    <div class="admin-portfolio-grid" id="adminPortfolioGrid">
+                        <!-- Portfolio items will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Appointments Tab -->
+                <div id="appointmentsTab" class="tab-content">
+                    <h3>Appointment Requests</h3>
+                    <div style="overflow-x: auto;">
+                        <table class="appointments-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Time</th>
+                                    <th>Name</th>
+                                    <th>Phone</th>
+                                    <th>Service</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="appointmentsTableBody">
+                                <tr>
+                                    <td colspan="6" style="text-align: center; padding: 2rem;">No appointments yet</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- SMS Settings Tab -->
+                <div id="settingsTab" class="tab-content">
+                    <h3>SMS Notification Settings</h3>
+                    <p style="background: var(--light); padding: 1rem; border-radius: 8px; margin-bottom: 2rem;">
+                        <strong>Note:</strong> SMS notifications will be sent to the owner's phone when a new appointment is booked.
+                    </p>
+                    
+                    <div class="form-group">
+                        <label>Owner Phone Number</label>
+                        <input type="tel" value="0793563866" disabled style="background: var(--light);">
+                    </div>
+
+                    <div class="form-group">
+                        <label>SMS Template</label>
+                        <textarea rows="6" disabled style="background: var(--light);">New appointment booked!
+
+Name: {name}
+Phone: {phone}
+Service: {service}
+Date: {date}
+Time: {time}
+
+- Felly Dreadlock Parlor</textarea>
+                    </div>
+
+                    <div style="background: #FFF3CD; padding: 1rem; border-radius: 8px; margin-top: 1rem;">
+                        <strong>⚠️ Backend Integration Required</strong>
+                        <p style="margin-top: 0.5rem;">To enable SMS notifications, you'll need to integrate with an SMS gateway service like:</p>
+                        <ul style="margin-top: 0.5rem; margin-left: 1.5rem;">
+                            <li>Africa's Talking</li>
+                            <li>Twilio</li>
+                            <li>SMS Gateway Kenya</li>
+                        </ul>
+                        <p style="margin-top: 0.5rem;">Contact your developer to complete the backend setup.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Schema.org Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HairSalon",
+        "name": "Felly Dreadlock Parlor",
+        "description": "Professional dreadlock installation, maintenance, and styling services for women in Cherangany",
+        "image": "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1200",
+        "telephone": "+254793563866",
+        "email": "info@fellydreadlocks.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Kachibora Center",
+            "addressLocality": "Cherangany",
+            "addressRegion": "Trans Nzoia County",
+            "addressCountry": "KE"
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "08:00",
+            "closes": "18:00"
+        },
+        "priceRange": "KSh 1000-5000",
+        "servesCuisine": "Hair Care",
+        "acceptsReservations": "True"
+    }
+    </script>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            });
+        });
+
+        // Set minimum date to today for booking
+        const dateInput = document.getElementById('date');
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+
+        // Local storage keys
+        const APPOINTMENTS_KEY = 'felly_appointments';
+        const PORTFOLIO_KEY = 'felly_portfolio';
+
+        // Form submission handler
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            const formData = {
+                id: Date.now(),
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                service: document.getElementById('service').value,
+                date: document.getElementById('date').value,
+                time: document.getElementById('time').value,
+                message: document.getElementById('message').value,
+                status: 'pending',
+                createdAt: new Date().toISOString()
+            };
+
+            // Save to local storage
+            let appointments = JSON.parse(localStorage.getItem(APPOINTMENTS_KEY) || '[]');
+            appointments.push(formData);
+            localStorage.setItem(APPOINTMENTS_KEY, JSON.stringify(appointments));
+
+            // Show success message
+            const successMessage = document.getElementById('successMessage');
+            successMessage.style.display = 'block';
+            
+            // Reset form
+            document.getElementById('bookingForm').reset();
+            
+            // In production, this would trigger SMS to owner
+            console.log('SMS would be sent to 0793563866:', formData);
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMessage.style.display = 'none';
+            }, 5000);
+            
+            successMessage.scrollIntoView({ behavior: 'smooth' });
+            
+            return false;
+        }
+
+        // Admin Modal Functions
+        function openAdminModal() {
+            document.getElementById('adminModal').style.display = 'block';
+            loadAppointments();
+            loadPortfolio();
+        }
+
+        function closeAdminModal() {
+            document.getElementById('adminModal').style.display = 'none';
+        }
+
+        function switchTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            document.querySelectorAll('.tab-button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected tab
+            document.getElementById(tabName + 'Tab').classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        // Portfolio Management
+        let selectedFiles = [];
+
+        function handleFileSelect(event) {
+            const files = Array.from(event.target.files);
+            selectedFiles = files;
+            
+            const previewGrid = document.getElementById('previewGrid');
+            previewGrid.innerHTML = '';
+
+            files.forEach((file, index) => {
+                if (file.type.startsWith('image/')) {
+                    const reader = new FileReader();
+                    reader.onload = (e) => {
+                        const div = document.createElement('div');
+                        div.className = 'preview-item';
+                        div.innerHTML = `
+                            <img src="${e.target.result}" alt="Preview">
+                            <button class="remove-btn" onclick="removePreview(${index})">×</button>
+                        `;
+                        previewGrid.appendChild(div);
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+        }
+
+        function removePreview(index) {
+            selectedFiles.splice(index, 1);
+            const fileInput = document.getElementById('portfolioUpload');
+            const dt = new DataTransfer();
+            selectedFiles.forEach(file => dt.items.add(file));
+            fileInput.files = dt.files;
+            
+            handleFileSelect({ target: { files: selectedFiles } });
+        }
+
+        function uploadPortfolioImages() {
+            if (selectedFiles.length === 0) {
+                alert('Please select at least one image');
+                return;
+            }
+
+            const title = document.getElementById('imageTitle').value || 'Untitled';
+            const description = document.getElementById('imageDescription').value || '';
+
+            let portfolio = JSON.parse(localStorage.getItem(PORTFOLIO_KEY) || '[]');
+
+            selectedFiles.forEach(file => {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    portfolio.push({
+                        id: Date.now() + Math.random(),
+                        image: e.target.result,
+                        title: title,
+                        description: description,
+                        uploadedAt: new Date().toISOString()
+                    });
+                    localStorage.setItem(PORTFOLIO_KEY, JSON.stringify(portfolio));
+                    loadPortfolio();
+                };
+                reader.readAsDataURL(file);
+            });
+
+            // Clear form
+            document.getElementById('portfolioUpload').value = '';
+            document.getElementById('imageTitle').value = '';
+            document.getElementById('imageDescription').value = '';
+            document.getElementById('previewGrid').innerHTML = '';
+            selectedFiles = [];
+
+            alert('Images uploaded successfully!');
+        }
+
+        function loadPortfolio() {
+            const portfolio = JSON.parse(localStorage.getItem(PORTFOLIO_KEY) || '[]');
+            const grid = document.getElementById('adminPortfolioGrid');
+            
+            if (portfolio.length === 0) {
+                grid.innerHTML = '<p style="grid-column: 1/-1; text-align: center; padding: 2rem;">No custom portfolio items yet. Upload your first image above!</p>';
+                return;
+            }
+
+            grid.innerHTML = portfolio.map(item => `
+                <div class="admin-portfolio-item">
+                    <img src="${item.image}" alt="${item.title}">
+                    <div class="portfolio-item-info">
+                        <h4 style="margin-bottom: 0.5rem;">${item.title}</h4>
+                        <p style="font-size: 0.9rem; color: #666;">${item.description}</p>
+                    </div>
+                    <button class="delete-portfolio-btn" onclick="deletePortfolioItem('${item.id}')">Delete</button>
+                </div>
+            `).join('');
+
+            // Also update the public portfolio
+            updatePublicPortfolio(portfolio);
+        }
+
+        function updatePublicPortfolio(portfolio) {
+            const publicGrid = document.getElementById('portfolioGrid');
+            
+            // Keep default items and add custom ones
+            const customHTML = portfolio.map(item => `
+                <div class="portfolio-item">
+                    <img src="${item.image}" alt="${item.title}">
+                    <div class="portfolio-overlay">
+                        <h4>${item.title}</h4>
+                        <p>${item.description}</p>
+                    </div>
+                </div>
+            `).join('');
+
+            // Add custom items after default ones
+            const defaultItems = publicGrid.querySelectorAll('.portfolio-item');
+            publicGrid.innerHTML = '';
+            defaultItems.forEach(item => publicGrid.appendChild(item));
+            publicGrid.innerHTML += customHTML;
+        }
+
+        function deletePortfolioItem(id) {
+            if (confirm('Are you sure you want to delete this portfolio item?')) {
+                let portfolio = JSON.parse(localStorage.getItem(PORTFOLIO_KEY) || '[]');
+                portfolio = portfolio.filter(item => item.id != id);
+                localStorage.setItem(PORTFOLIO_KEY, JSON.stringify(portfolio));
+                loadPortfolio();
+            }
+        }
+
+        function loadAppointments() {
+            const appointments = JSON.parse(localStorage.getItem(APPOINTMENTS_KEY) || '[]');
+            const tbody = document.getElementById('appointmentsTableBody');
+            
+            if (appointments.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="6" style="text-align: center; padding: 2rem;">No appointments yet</td></tr>';
+                return;
+            }
+
+            tbody.innerHTML = appointments.reverse().map(apt => `
+                <tr>
+                    <td>${apt.date}</td>
+                    <td>${apt.time}</td>
+                    <td>${apt.name}</td>
+                    <td>${apt.phone}</td>
+                    <td>${apt.service}</td>
+                    <td><span class="status-badge status-${apt.status}">${apt.status}</span></td>
+                </tr>
+            `).join('');
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('adminModal');
+            if (event.target == modal) {
+                closeAdminModal();
+            }
+        }
+
+        // Load portfolio on page load
+        window.addEventListener('load', function() {
+            const portfolio = JSON.parse(localStorage.getItem(PORTFOLIO_KEY) || '[]');
+            if (portfolio.length > 0) {
+                updatePublicPortfolio(portfolio);
+            }
+        });
+    </script>
+</body>
+</html>
